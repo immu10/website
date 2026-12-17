@@ -11,7 +11,7 @@ import { USER } from "@/app/lib/github";
 
 export const dynamic = "force-dynamic";
 
-const REPO = "site";
+const REPO = "website";
 const LABEL = "health-check";
 const TITLE = "⚠ immu10.com health check failed";
 

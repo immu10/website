@@ -16,7 +16,7 @@ export async function GET(request) {
   }
 
   const res = await fetch(
-    "https://api.github.com/repos/immu10/site/actions/workflows/refresh-projects-snapshot.yml/dispatches",
+    "https://api.github.com/repos/immu10/website/actions/workflows/refresh-projects-snapshot.yml/dispatches",
     {
       method: "POST",
       headers: {
