@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T06:12:20.551Z",
+  "generatedAt": "2026-12-25T06:12:22.461Z",
   "projects": [
     {
       "slug": "OnscreenTranslator",
@@ -165,6 +165,19 @@
       "screenshots": [
         "https://raw.githubusercontent.com/immu10/PDF-Summarization-Mistral/HEAD/image.png"
       ],
+      "demo": null
+    },
+    {
+      "slug": "volume-remote",
+      "readmeOnly": false,
+      "title": "Volume Remote",
+      "tags": [],
+      "homepage": null,
+      "htmlUrl": "https://github.com/immu10/volume-remote",
+      "archived": false,
+      "pushedAt": "2026-12-24T18:19:11Z",
+      "video": null,
+      "screenshots": [],
       "demo": null
     },
     {
